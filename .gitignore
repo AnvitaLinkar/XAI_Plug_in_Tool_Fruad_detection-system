@@ -1,0 +1,7 @@
+archive (24)/
+*.zip
+*.csv
+*.pkl
+*.ipynb
+__pycache__/  
+.vscode/
